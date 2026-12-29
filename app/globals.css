@@ -48,7 +48,7 @@ button, input, select, textarea { font: inherit; }
 .hero h1, .page-hero h1 { margin: 26px 0 20px; font-size: clamp(72px, 10.1vw, 144px); font-weight: 700; line-height: .82; letter-spacing: -.045em; }
 .hero h1 span, .page-hero h1 span, .intro-copy h2 span, .offerings-heading h2 span, .home-cta h2 span, .service-cta h2 span, .portfolio-cta h2 span { color: var(--lime); }
 .hero-copy { max-width: 440px; margin: 30px 0; color: #b6c4bb; font-size: 21px; line-height: 1.45; }
-.hero-actions { display: flex; align-items: center; gap: 30px; }
+.hero-actions { display: flex; align-items: center; gap: 30px; padding-bottom: 48px; }
 .text-link { font-size: 15px; font-weight: 600; }
 .text-link span { margin-left: 9px; color: var(--lime); }
 .hero-aside { position: absolute; right: 0; bottom: 35px; display: flex; align-items: center; gap: 15px; color: var(--muted); font-size: 12px; letter-spacing: .13em; text-transform: uppercase; writing-mode: vertical-rl; }
