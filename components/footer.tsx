@@ -7,8 +7,7 @@ export default function Footer() {
       <div className="footer-top">
         <div className="footer-brand">
           <Link className="wordmark" href="/">
-            <span className="wordmark-mark">GD<span>×</span></span>
-            <span className="wordmark-name">EX MACHINA</span>
+            GD<span className="wordmark-dot">.</span> EX MACHINA
           </Link>
           <p>Independent by nature.<br />Unmistakable by design.</p>
         </div>

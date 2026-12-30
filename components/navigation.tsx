@@ -19,8 +19,7 @@ export default function Navigation() {
     <header className="site-header">
       <nav className="nav-shell" aria-label="Main navigation">
         <Link className="wordmark" href="/" onClick={() => setOpen(false)}>
-          <span className="wordmark-mark">GD<span>×</span></span>
-          <span className="wordmark-name">EX MACHINA</span>
+          GD<span className="wordmark-dot">.</span> EX MACHINA
         </Link>
         <button
           aria-expanded={open}
