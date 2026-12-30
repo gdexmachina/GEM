@@ -31,13 +31,13 @@ export default function HomePage() {
         <div className="intro-layout">
           <div className="about-visual">
             <div className="about-photo" role="img" aria-label="Creative working space with a desktop computer and design materials" />
-            <span className="photo-caption">IDEAS INTO INTERFACES — 2025</span>
+            <span className="photo-caption">THE SOLUTION TO YOUR DESIGN PROBLEMS</span>
             <span className="about-cross" aria-hidden="true">✳</span>
           </div>
           <div className="intro-copy">
             <p className="eyebrow green">Getting to know...</p>
             <h2>The studio<br /><span>behind</span><br />the work.</h2>
-            <p> GD Ex Machina is a creative studio at the intersection of logic and creativity, where thoughtful design meets purposeful development. Combining technical precision with visual expression, the studio creates digital solutions that solve real problems while delivering intuitive, engaging experiences. </p>
+            <p> GD Ex Machina is a creative studio that combines technical precision with visual expression, the studio creates digital solutions that solve real problems while delivering intuitive, engaging experiences. </p>
             <p> From distinctive brand identities and digital illustrations to fully developed websites, every project is approached with intention, precision, and attention to detail — creating work that not only looks good but is built to last. </p>
             <Link className="button button--outline" href="/services">See what I can do <span aria-hidden="true">↗</span></Link>
           </div>
