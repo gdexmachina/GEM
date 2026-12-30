@@ -21,8 +21,8 @@ button, input, select, textarea { font: inherit; }
 .eyebrow { color: var(--muted); font-size: 13px; font-weight: 700; letter-spacing: .14em; line-height: 1.4; text-transform: uppercase; }
 .site-header { position: absolute; z-index: 20; inset: 0 0 auto; border-bottom: 1px solid rgba(221, 234, 226, .1); }
 .nav-shell { width: min(1440px, calc(100% - 96px)); height: 88px; margin: auto; display: flex; align-items: center; justify-content: space-between; }
-.wordmark { display: inline-flex; align-items: center; color: var(--paper); font-size: 22px; font-weight: 700; letter-spacing: .015em; transition: color .2s ease, transform .2s ease; transform-origin: left center; }
-.wordmark-dot { width: .42em; height: .42em; flex: 0 0 auto; align-self: center; margin-inline: 3px 1px; border-radius: 50%; background: var(--lime); }
+.wordmark { display: inline-flex; align-items: center; gap: .14em; color: var(--paper); font-size: 22px; font-weight: 700; letter-spacing: .015em; transition: color .2s ease, transform .2s ease; transform-origin: left center; }
+.wordmark-dot { width: .42em; height: .42em; flex: 0 0 auto; border-radius: 50%; background: var(--lime); }
 .wordmark:hover { color: var(--lime); transform: scale(1.06); }
 .nav-content, .nav-links { display: flex; align-items: center; }
 .nav-content { gap: 42px; }
