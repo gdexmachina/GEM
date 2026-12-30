@@ -13,9 +13,9 @@ export default function ServicesPage() {
   return (
     <>
       <section className="page-hero page-width">
-        <p className="eyebrow"><span className="pulse-dot" /> Services / 06 ways to move forward</p>
-        <h1>Good ideas,<br /><span>made real.</span></h1>
-        <p className="page-hero-copy">The right mix of design, development and digital know-how to take your next thing from “what if?” to “what&apos;s next?”</p>
+        <p className="eyebrow"><span className="pulse-dot" /> Services </p>
+        <h1>What I can do<br /><span>for you.</span></h1>
+        <p className="page-hero-copy">The right mix of design, development and digital know-how to make your vision a reality.</p>
         <span className="page-hero-number" aria-hidden="true">01—06</span>
       </section>
       <section className="services-list page-width">
