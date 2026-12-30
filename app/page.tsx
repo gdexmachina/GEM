@@ -15,7 +15,7 @@ export default function HomePage() {
         <div className="hero-content page-width">
           <p className="eyebrow hero-kicker"><span className="pulse-dot" /> Independent creative studio </p>
           <h1>GD EX<br /><span>MACHINA</span></h1>
-          <p className="hero-copy">I build bold websites and visual identities for people with something to say.</p>
+          <p className="hero-copy">Building bold websites and visual identities for people with a vision.</p>
           <div className="hero-actions">
             <Link className="button button--lime" href="/contact">Start a project <span aria-hidden="true">↗</span></Link>
             <Link className="text-link" href="/portfolio">Explore selected work <span aria-hidden="true">↓</span></Link>
@@ -37,7 +37,7 @@ export default function HomePage() {
           <div className="intro-copy">
             <p className="eyebrow green">Getting to know...</p>
             <h2>The studio<br /><span>behind</span><br />the work.</h2>
-            <p> GD Ex Machina is a creative studio that combines technical precision with visual expression, the studio creates digital solutions that solve real problems while delivering intuitive, engaging experiences. </p>
+            <p> GD Ex Machina is a creative studio that combines technical precision with visual expression to create digital solutions that solve real problems. </p>
             <p> From distinctive brand identities and digital illustrations to fully developed websites, every project is approached with intention, precision, and attention to detail — creating work that not only looks good but is built to last. </p>
             <Link className="button button--outline" href="/services">See what I can do <span aria-hidden="true">↗</span></Link>
           </div>

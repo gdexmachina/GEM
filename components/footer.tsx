@@ -9,7 +9,7 @@ export default function Footer() {
           <Link className="wordmark" href="/">
             <span>GD</span><span aria-hidden="true" className="wordmark-dot" /><span>EX MACHINA</span>
           </Link>
-          <p>Independent by nature.<br />Unmistakable by design.</p>
+          <p>The solution to your design problems.</p>
         </div>
         <div className="footer-links">
           <span className="eyebrow">Explore</span>
