@@ -5,16 +5,16 @@ export default function PortfolioPage() {
   return (
     <>
       <section className="page-hero portfolio-hero page-width">
-        <p className="eyebrow"><span className="pulse-dot" /> Portfolio / Selected projects</p>
-        <h1>Proof of<br /><span>possibility.</span></h1>
-        <p className="page-hero-copy">A few things I&apos;ve helped bring to life. Different briefs, different worlds, always made with intent.</p>
+        <p className="eyebrow"><span className="pulse-dot" /> Portfolio </p>
+        <h1>Selected<br /><span>Projects.</span></h1>
+        <p className="page-hero-copy">A curated collection of past projects spanning web development, brand identity, and visual design.</p>
         <span className="page-hero-number" aria-hidden="true">2024—25</span>
       </section>
       <section className="portfolio-section page-width">
         <PortfolioBrowser />
       </section>
       <section className="portfolio-cta page-width">
-        <div><p className="eyebrow green">More in the making</p><h2>Want to see<br /><span>what&apos;s next?</span></h2></div>
+        <div><p className="eyebrow green">Behind the scenes</p><h2>Want to see what&apos;s<br /><span> under the hood?</span></h2></div>
         <p>Follow the process, explore more visual experiments and catch the next thing as it happens.</p>
         <div className="portfolio-social-cta">
           <a className="button button--outline" href="https://github.com/" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
