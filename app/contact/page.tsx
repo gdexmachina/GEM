@@ -12,7 +12,8 @@ export default function ContactPage() {
       </section>
       <section className="contact-layout page-width">
         <aside className="contact-info">
-          <div className="contact-detail"><span className="eyebrow">Email</span><a href="mailto:hello@gdexmachina.com">hello@gdexmachina.com</a></div>
+          <div className="contact-detail"><span className="eyebrow">Email</span><a href="mailto:gdexmachina@gmail.com">gdexmachina@gmail.com</a></div>
+          <div className="contact-detail"><span className="eyebrow">Phone</span><a href="tel:+27743450258">+27 74 345 0258</a></div>
           <div className="contact-detail"><span className="eyebrow">Based In</span><p>Pretoria</p></div>
           <div className="contact-detail"><span className="eyebrow">Elsewhere online</span><SocialLinks /></div>
           <div className="contact-note"><span className="pulse-dot" />I Typically respond within 24 hours.</div>

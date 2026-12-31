@@ -21,7 +21,7 @@ export default function Footer() {
         <div className="footer-social">
           <span className="eyebrow">Find me elsewhere</span>
           <SocialLinks compact />
-          <a className="footer-email" href="mailto:hello@gdexmachina.com">hello@gdexmachina.com</a>
+          <a className="footer-email" href="mailto:gdexmachina@gmail.com">gdexmachina@gmail.com</a>
         </div>
       </div>
       <div className="footer-bottom">

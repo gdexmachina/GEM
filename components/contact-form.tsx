@@ -18,7 +18,7 @@ export default function ContactForm() {
       "",
       String(data.get("message")),
     ].join("\n");
-    window.location.href = `mailto:hello@gdexmachina.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    window.location.href = `mailto:gdexmachina@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     setSent(true);
   }
 
@@ -42,7 +42,7 @@ export default function ContactForm() {
       </label>
       <label>Tell me a little about it<textarea name="message" rows={5} placeholder="The big idea, the small details, the deadline..." required /></label>
       <button className="button button--lime form-submit" type="submit">Send your brief <span aria-hidden="true">↗</span></button>
-      {sent && <p className="form-success" role="status">Your email app should open with your project details ready to send. If it doesn&apos;t, email hello@gdexmachina.com directly.</p>}
+      {sent && <p className="form-success" role="status">Your email app should open with your project details ready to send. If it doesn&apos;t, email gdexmachina@gmail.com directly.</p>}
       <p className="form-note">This form opens your email app to send your message directly.</p>
     </form>
   );
