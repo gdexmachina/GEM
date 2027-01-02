@@ -1,9 +1,9 @@
 const socialLinks = [
-  { name: "Instagram", href: "https://www.instagram.com/" },
-  { name: "TikTok", href: "https://www.tiktok.com/" },
-  { name: "Behance", href: "https://www.behance.net/" },
-  { name: "GitHub", href: "https://github.com/" },
-  { name: "LinkedIn", href: "https://www.linkedin.com/" },
+  { name: "Instagram", href: "https://www.instagram.com/gdexmachina/" },
+  { name: "TikTok", href: "https://www.tiktok.com/@gdexmachina" },
+  { name: "Behance", href: "https://www.behance.net/gdexmachina" },
+  { name: "GitHub", href: "https://github.com/gdexmachina" },
+  { name: "LinkedIn", href: "https://www.linkedin.com/in/georgina-msiza-4a96a4295" },
 ];
 
 function SocialIcon({ name }: { name: string }) {
