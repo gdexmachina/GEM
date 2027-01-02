@@ -8,6 +8,7 @@ export type Project = {
   year: string;
   description: string;
   image: string;
+  detailImage: string;
   imageAlt: string;
   url: string;
   label: string;
@@ -22,8 +23,9 @@ export const projects: Project[] = [
     year: "2025",
     description:
       "A warm, editorial digital home for a creative studio built to make every project feel like a first look.",
-    image: "photo-1497366754035-f200968a6e72",
-    imageAlt: "Light-filled creative studio interior",
+    image: "/images/website-1-grid.png",
+    detailImage: "/images/website-1-detail.webp",
+    imageAlt: "Casa de Luca website design preview",
     url: "https://example.com",
     label: "AS",
   },
@@ -35,8 +37,9 @@ export const projects: Project[] = [
     year: "2025",
     description:
       "A high-energy storefront serving bold coffee, with a fast product journey and a visual identity built for the scroll.",
-    image: "photo-1445116572660-236099ec97a0",
-    imageAlt: "Modern coffee shop counter",
+    image: "/images/website-2-grid.png",
+    detailImage: "/images/website-2-detail.webp",
+    imageAlt: "Website design preview",
     url: "https://example.com",
     label: "KC",
   },
@@ -48,8 +51,9 @@ export const projects: Project[] = [
     year: "2024",
     description:
       "A minimal portfolio that gives the architecture room to speak, pairing expressive imagery with a calm, considered layout.",
-    image: "photo-1600607687939-ce8a6c25118c",
-    imageAlt: "Contemporary architecture and interior",
+    image: "/images/website-3-grid.png",
+    detailImage: "/images/website-3-detail.webp",
+    imageAlt: "Website design preview",
     url: "https://example.com",
     label: "FA",
   },
@@ -61,8 +65,9 @@ export const projects: Project[] = [
     year: "2025",
     description:
       "A trail-ready identity system for a new generation of outdoor explorers. Made to be unmistakable on and off the map.",
-    image: "photo-1464822759023-fed622ff2c3b",
-    imageAlt: "Mountain range under a dramatic sky",
+    image: "/images/logo-1-grid.png",
+    detailImage: "/images/logo-1-detail.png",
+    imageAlt: "Logo and branding project preview",
     url: "https://www.behance.net",
     label: "N°",
   },
@@ -74,8 +79,9 @@ export const projects: Project[] = [
     year: "2024",
     description:
       "A friendly, flexible visual identity for a neighborhood market with good things to eat and even better people to meet.",
-    image: "photo-1542838132-92c53300491e",
-    imageAlt: "Colorful fresh produce at a market",
+    image: "/images/logo-2-grid.png",
+    detailImage: "/images/logo-2-detail.png",
+    imageAlt: "Logo and branding project preview",
     url: "https://www.behance.net",
     label: "GF",
   },
@@ -87,8 +93,9 @@ export const projects: Project[] = [
     year: "2024",
     description:
       "A sharp, sonic identity for an independent record label that lives between the crate dig and the dance floor.",
-    image: "photo-1516280440614-37939bbacd81",
-    imageAlt: "Musician performing on stage",
+    image: "/images/logo-3-grid.png",
+    detailImage: "/images/logo-3-detail.png",
+    imageAlt: "Logo and branding project preview",
     url: "https://www.behance.net",
     label: "M.",
   },
@@ -100,8 +107,9 @@ export const projects: Project[] = [
     year: "2025",
     description:
       "A punchy event poster series for a late-night celebration of electronic music and art.",
-    image: "photo-1470225620780-dba8ba36b745",
-    imageAlt: "Crowd at a colorful live music event",
+    image: "/images/poster-1.png",
+    detailImage: "/images/poster-1.png",
+    imageAlt: "Poster design project preview",
     url: "https://www.behance.net",
     label: "ED",
   },
@@ -113,8 +121,9 @@ export const projects: Project[] = [
     year: "2024",
     description:
       "A bright print campaign celebrating the small independent gardens putting a little wild back in the city.",
-    image: "photo-1490750967868-88aa4486c946",
-    imageAlt: "Fresh flowers in soft afternoon light",
+    image: "/images/poster-2.png",
+    detailImage: "/images/poster-2.png",
+    imageAlt: "Poster design project preview",
     url: "https://www.behance.net",
     label: "CB",
   },

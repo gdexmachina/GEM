@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { projects } from "@/lib/projects";
@@ -19,7 +20,15 @@ export default function ProjectPage({ params }: { params: { slug: string } }) {
           <div><p className="eyebrow green">{project.category} / {project.year}</p><h1>{project.name}<span className="green">.</span></h1></div>
           <p>{project.description}</p>
         </div>
-        <div className="project-detail-image" role="img" aria-label={project.imageAlt} style={{ backgroundImage: `url(https://images.unsplash.com/${project.image}?auto=format&fit=crop&w=1800&q=90)` }}>
+        <div className="project-detail-image">
+          <Image
+            className="project-detail-photo"
+            src={project.detailImage}
+            alt={project.imageAlt}
+            fill
+            sizes="(max-width: 680px) 100vw, 1240px"
+            priority
+          />
           <span>{project.label}</span>
         </div>
         <div className="project-detail-meta">

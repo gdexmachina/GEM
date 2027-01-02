@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 const offerings = [
@@ -30,7 +31,14 @@ export default function HomePage() {
         <div className="section-label"><span>01 / About GD Ex Machina</span><span className="line" /></div>
         <div className="intro-layout">
           <div className="about-visual">
-            <div className="about-photo" role="img" aria-label="Creative working space with a desktop computer and design materials" />
+            <div className="about-photo">
+              <Image
+                src="/images/about.png"
+                alt="GD Ex Machina logo"
+                fill
+                sizes="(max-width: 680px) 100vw, (max-width: 900px) 45vw, 560px"
+              />
+            </div>
             <span className="photo-caption">THE SOLUTION TO YOUR DESIGN PROBLEMS</span>
             <span className="about-cross" aria-hidden="true">✳</span>
           </div>

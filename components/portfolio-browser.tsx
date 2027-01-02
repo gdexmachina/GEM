@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import { projects, type ProjectType } from "@/lib/projects";
@@ -37,11 +38,12 @@ export default function PortfolioBrowser() {
             style={{ animationDelay: `${index * 70}ms` }}
           >
             <div className="project-image-wrap">
-              <div
+              <Image
                 className="project-image"
-                role="img"
-                aria-label={project.imageAlt}
-                style={{ backgroundImage: `url(https://images.unsplash.com/${project.image}?auto=format&fit=crop&w=1200&q=85)` }}
+                src={project.image}
+                alt={project.imageAlt}
+                fill
+                sizes="(max-width: 680px) 100vw, (max-width: 900px) 50vw, 600px"
               />
               <span className="project-index">0{projects.indexOf(project) + 1}</span>
               <span className="project-open" aria-hidden="true">↗</span>
